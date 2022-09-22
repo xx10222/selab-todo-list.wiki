@@ -1,1 +1,5 @@
-https://atoz-developer.tistory.com/121
+## HTTP Status Code란?
+- HTTP 상태 코드
+- 클라이언트가 보낸 HTTP 요청에 대한 서버의 응답을 코드로 표현한 것으로 해당 코드로 요청의 성공 및 실패 요인 등을 알 수 있다
+
+
