@@ -1,0 +1,1 @@
+https://vividswan.tistory.com/entry/Spring-GlobalExceptionHandler-%EC%83%9D%EC%84%B1
