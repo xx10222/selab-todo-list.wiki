@@ -49,7 +49,8 @@ public class SampleController {
 ```
 <br/>
 위와 같이 코드를 짜고 요청을 보내면, 상태 코드가 200으로 오는 것을 확인할 수 있다
-![image](https://user-images.githubusercontent.com/79418036/191892248-a0b10f97-40eb-45d6-a49e-a5b71f73bd79.png)
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbFv5fs%2FbtqG68WXaGm%2FO5QBpLvWYIDACmVHU0Lq7K%2Fimg.png)
+
 
 <br/><br/>
 또한 상태코드(Status), 헤더(headers), 응답 데이터(ResponseData)를 담는 생성자도 존재한다
