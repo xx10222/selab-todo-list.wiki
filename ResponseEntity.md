@@ -48,8 +48,10 @@ public class SampleController {
 }
 ```
 <br/>
-위와 같이 코드를 짜고 요청을 보내면, 상태 코드가 200으로 오는 것을 확인할 수 있다
-![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbFv5fs%2FbtqG68WXaGm%2FO5QBpLvWYIDACmVHU0Lq7K%2Fimg.png)
+위와 같이 코드를 짜고 요청을 보내면, 상태 코드가 200으로 오는 것을 확인할 수 있다  
+
+![image](https://user-images.githubusercontent.com/79418036/191893483-ea860af9-54a6-4415-b70e-9e6956d8be62.png)
+
 
 
 <br/><br/>
@@ -136,8 +138,9 @@ public class UserController {
 그리고 위와 같이 Controller를 하나 만든 후, id를 통해서 User를 가져오고 Message 클래스를 통해서 StatusCode, ResponseMessage, ResponseData를 담아서 클라이언트에게 응답을 보내는 코드이다
 
 <br/>
-이제 실행을 해보면 다음과 같은 결과를 확인하면 다음과 같다
-![image](https://user-images.githubusercontent.com/79418036/191893228-cc2e7795-799e-4c3c-b64a-483674287030.png)
+이제 실행을 해보면 다음과 같은 결과를 확인하면 다음과 같다  
+![image](https://user-images.githubusercontent.com/79418036/191893588-890d9c72-3124-44de-96ab-8fb4452d7eaa.png)
+
 
 
 
