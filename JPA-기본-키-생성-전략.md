@@ -49,7 +49,7 @@ public class User {
 ``` 
 
 - 기본키 생성을 데이터베이스에 위임해준다
-- 주로 MySQL, PostgreSQL, SQL Server, DB2에 사용하며 AUTO_INCREMENT를 이용하여 기본키를 생성한다
+- 주로 MySQL, PostgreSQL, SQL Server, DB2에 사용하며 `AUTO_INCREMENT` 를 이용하여 기본키를 생성한다
 - JPA는 보통 commit 시점에 모아둔 쿼리들을 DB로 전송한다
 - 그런데 `AUTO_INCREMENT` 는 Insert 시 기본 키 값이 생성된다
 - `AUTO_INCREMENT` 사용 시 commit을 하지 않으면 기본 키 값을 알 수 없다는 말인데, 이러한 경우 해당 기본키 값을 참조하는 로직이 있거나 영속성 객체를 만들 때 문제가 생긴다!
