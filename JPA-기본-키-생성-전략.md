@@ -51,9 +51,9 @@ public class User {
 - 기본키 생성을 데이터베이스에 위임해준다
 - 주로 MySQL, PostgreSQL, SQL Server, DB2에 사용하며 AUTO_INCREMENT를 이용하여 기본키를 생성한다
 - JPA는 보통 commit 시점에 모아둔 쿼리들을 DB로 전송한다
-- 그런데 AUTO_INCREMENT는 Insert 시 기본 키 값이 생성된다
-- AUTO_INCREMENT 사용 시 commit을 하지 않으면 기본 키 값을 알 수 없다는 말인데, 이러한 경우 해당 기본키 값을 참조하는 로직이 있거나 영속성 객체를 만들 때 문제가 생긴다!
-- 따라서 AUTO_INCREMENT를 사용하면 예외적으로 persist 시점에 바로 DB로 쿼리를 전송하여 PK 값 생성 후 객체에 저장한다
+- 그런데 `AUTO_INCREMENT` 는 Insert 시 기본 키 값이 생성된다
+- `AUTO_INCREMENT` 사용 시 commit을 하지 않으면 기본 키 값을 알 수 없다는 말인데, 이러한 경우 해당 기본키 값을 참조하는 로직이 있거나 영속성 객체를 만들 때 문제가 생긴다!
+- 따라서 `AUTO_INCREMENT` 를 사용하면 예외적으로 persist 시점에 바로 DB로 쿼리를 전송하여 PK 값 생성 후 객체에 저장한다
 - 단점으로는 Insert 쿼리를 모아서 한 번에 DB로 전송하는 것이 불가능하다
 
 <br/>
@@ -103,7 +103,7 @@ public class User {
 - 데이터베이스 시퀀스는 유일한 값을 순서대로 생성하는 특별한 데이터베이스 오브젝트이다
 - 오라클, PostgreSQL, DB2, H2, MariaDB (10.3 버전 이상)에서 사용 가능하다
 - 단점은 persist 시 next sequence를 DB에서 발급받으며, 이는 잦은 DB 호출로 인한 성능 저하로 연결될 수 있다
-- 그래서 allocationSize 속성을 통해 최대한 DB 호출을 줄여야 한다
+- 그래서 `allocationSize` 속성을 통해 최대한 DB 호출을 줄여야 한다
 - 장점은 쓰기지연을 통해 SQL 쿼리를 commit 시 한번에 DB로 전송해 DB 호출을 최소화할 수 있다
 
 ![image](https://user-images.githubusercontent.com/79418036/192952198-0a93d1f8-67d6-486a-ad23-1d5aea2d962a.png)
