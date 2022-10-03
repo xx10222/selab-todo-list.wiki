@@ -1,3 +1,11 @@
+# Spring Boot에서 예외 처리를 하는 방법
+1. 전역 처리 - `@ControllerAdvice`
+2. 컨트롤러 단에서 처리 - `@ExceptionHandler`
+3. 메소드 단위 처리 - `try/catch`   
+
+<br/>
+
+
 ## GlobalExceptionHandler
 Controller를 작성할 때 예외 상황을 고려하며 처리하는 작업이 늘어남에 따라, Spring MVC에서는 `@ExceptionHandler`와 `@ControllerAdvice`를 이용하여 처리하고 ResponseEntity를 이용하여 예외 메시지를 구성한다
 
