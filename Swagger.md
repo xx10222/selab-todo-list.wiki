@@ -38,4 +38,9 @@ public class SwaggerConfig {
 - `false` : 기본 응답 코드를 노출하지 않음
 - `apis` : api 스펙이 작성되어 있는 패키지(Controller)를 지정
 - `paths` : apis에 있는 API 중 특정 path를 선택한다
-- `apiInfo` : Swagger UI로 노출할 정보
+- `apiInfo` : Swagger UI로 노출할 정보   
+
+<br/>
+
+### Swagger 어노테이션
+![image](https://user-images.githubusercontent.com/79418036/193753196-43b6d5aa-9814-4baa-95b5-38549f61f342.png)
